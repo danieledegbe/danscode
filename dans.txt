@@ -1,0 +1,5 @@
+high-school-path/
+│
+├── index.html
+├── style.css
+└── script.js

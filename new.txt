@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>High School Path for Careers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Plan Your High School Path</h1>
+    <div class="container">
+        <label for="career">Choose a career:</label>
+        <select id="career" onchange="showPath()">
+            <option value="">-- Select a career --</option>
+            <option value="doctor">Doctor</option>
+            <option value="engineer">Engineer</option>
+            <option value="teacher">Teacher</option>
+            <option value="artist">Artist</option>
+            <option value="software">Software Developer</option>
+            <option value="lawyer">Lawyer</option>
+            <option value="nurse">Nurse</option>
+            <option value="pilot">Pilot</option>
+            <option value="entrepreneur">Entrepreneur</option>
+        </select>
+
+        <div id="pathResult" class="result" style="display:none;"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
